@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, we're TechInfoo 👋
 
-<!--
-**techinfoo-fonts/techinfoo-fonts** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+TechInfoo is a small collection of free copy-and-paste text tools for making your posts, bios and messages stand out — no sign-up needed.
 
-Here are some ideas to get you started:
+We build simple generators for fancy fonts, symbols and kaomoji that work anywhere you can paste text, including Instagram, TikTok and Discord.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Try a few tools
+
+- [TechInfoo home](https://techinfoo.com/) — browse all the font and symbol tools
+- [Star Copy and Paste](https://techinfoo.com/star-copy-and-paste/) — star symbols like ★, ☆ and ✦, ready to copy
+- [Invisible Text](https://techinfoo.com/invisible-text/) — blank characters for empty messages and names
+- [Cursed Text Generator](https://techinfoo.com/cursed-text-generator/) — glitchy, distorted text in one click
+
+Everything is free and runs in your browser. Pick a style, type your text, and copy it wherever you like.
